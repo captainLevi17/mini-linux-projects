@@ -1,10 +1,18 @@
 #!/bin/bash
 
-echo "=============================================================="
-echo "Welcome to MLSG's noob backup utility"
-echo "=============================================================="
+TITLE="MLSG's Backup tool"
+CYAN='\033[1;36m'
+BLUE='\033[1;34m'
+RED='\033[0;31m'
+GREEN='\033[1;32m'
+NC='\033[0m'
 
-echo "=============================================================="
+echo -e "${CYAN}╔══════════════════════════════════════════════════════════════╗${NC}"
+printf "${CYAN}║${BLUE} %-58s ${CYAN}  ║${NC}\n" "$TITLE"
+echo -e "${CYAN}╚══════════════════════════════════════════════════════════════╝${NC}"
+sleep 0.5s
+
+
 read -p "Please enter the file or directory to backup (NO RELATIVE PATH): " SRC_DIR
 if [ ! -d "$SRC_DIR" ]
 then

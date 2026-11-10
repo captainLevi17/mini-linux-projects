@@ -1,23 +1,26 @@
 #!/bin/bash
 
-BLUE='\033[0;34m'
-RED='\033[1;31m'
+TITLE="MLSG's File Organiser"
+CYAN='\033[1;36m'
+BLUE='\033[1;34m'
+RED='\033[0;31m'
 GREEN='\033[1;32m'
-NC='\033[0m' # No Color
-
+NC='\033[0m'
 
 if [ $# -gt 1 ]
 then
-echo "Sorry, only one directory at a time please"
-echo "Exiting now..."
+echo -e "${RED}Sorry, only one directory at a time please"
+echo -e "Exiting now...${NC}"
 sleep 1s
 exit
 fi
 
-echo "=============================================================="
-echo "============= Welcome to MLSG's file organiser  ============="
-echo "=============================================================="
+echo -e "${CYAN}╔══════════════════════════════════════════════════════════════╗${NC}"
+printf "${CYAN}║${BLUE} %-58s ${CYAN}  ║${NC}\n" "$TITLE"
+echo -e "${CYAN}╚══════════════════════════════════════════════════════════════╝${NC}"
 sleep 0.5s
+
+
 if [ $1 ]
 then
 echo "=============================================================="
@@ -36,10 +39,10 @@ sleep 1s
 if [ -d "$TARGET_DIR" ]
 then
 	echo "=============================================================="
-	echo "Great, let's get started!"
+	echo -e "${GREEN}Great, let's get started!${NC}"
 else
 	echo "=============================================================="
-	echo "Sorry, not a valid directory. Exiting now..."
+	echo -e "${RED}Sorry, not a valid directory. Exiting now...${NC}"
 	sleep 1.5s
 	exit
 fi
@@ -51,10 +54,16 @@ do
 	filename=$(basename "$file")
 	ext="${filename##*.}"
 	# Create a directory for the extension if it doesn't exist
-	mkdir -p "$TARGET_DIR/$ext"
-
-	# Move the file into its respective extension folder
-	mv "$file" "$TARGET_DIR/$ext/"
-	echo "Moved $filename to $ext/"
+		if [ -d "$TARGET_DIR/$ext" ]
+		then
+			mv "$file" "$TARGET_DIR/$ext/"
+			echo "Moved $filename to $ext/"
+		else
+			mkdir -p "$TARGET_DIR/$ext.d"
+			mv "$file" "$TARGET_DIR/$ext.d/"
+			echo "Moved $filename to $ext.d/"
+		fi
 	fi
 done
+
+echo -e "${GREEN} ALL DONE! ${NC}"

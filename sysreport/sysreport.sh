@@ -1,12 +1,16 @@
 #!/bin/bash
 
-BLUE='\033[0;34m'
+TITLE="MLSG's System Report"
+CYAN='\033[1;36m'
+BLUE='\033[1;34m'
+RED='\033[0;31m'
 GREEN='\033[1;32m'
-NC='\033[0m' # No Color
+NC='\033[0m'
 
-echo -e "${BLUE}=============================================================="
-echo  "============= Welcome to MLSG's system report  ============="
-echo -e "==============================================================${NC}"
+echo -e "${CYAN}╔══════════════════════════════════════════════════════════════╗${NC}"
+printf "${CYAN}║${BLUE} %-58s ${CYAN}  ║${NC}\n" "$TITLE"
+echo -e "${CYAN}╚══════════════════════════════════════════════════════════════╝${NC}"
+sleep 0.5s
 
 echo -e "${GREEN}Generated on:${NC} $(date)"
 echo -e "${BLUE} ======= System Information Report ======= ${NC}"
