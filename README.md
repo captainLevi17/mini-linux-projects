@@ -21,10 +21,10 @@ Each project is designed to build practical shell scripting skills, master core 
 | :---: | :--- | :--- | :---: |
 | **01** | **[System Information Reporter](./sysreport)** | `hostname`, `uname`, `grep`, `cut`, `uptime`, `free`, `df`, pipes, command substitution, stdout redirection | ✅ Completed |
 | **02** | **[File Organizer](./file-organizer)** | `mv`, `mkdir`, `for` loops, conditional testing (`-f`), parameter expansion (`${##*.}`) | ✅ Completed |
-| **03** | **[Backup & Restore Utility](./backup-utility)** | `tar`, compression (`gzip`), timestamps (`date`), archive creation (`-c`), interactive selection, restoration testing (`-x -C`) | 🔄 In Progress |
+| **03** | **[Backup & Restore Utility](./backup-utility)** | `tar`, compression (`gzip`), timestamps (`date`), archive creation (`-c`), interactive selection, restoration testing (`-x -C`) |  ✅ Completed |
 | **04** | **[Disk Space Monitor](./disk-monitor)** | `df`, `awk`, `tr`, numeric conditionals (`-gt`), threshold alerting | ✅ Completed |
-| **05** | **Service Health Checker** | `systemctl`, service management, process inspection, system logs | ⏳ Upcoming |
-| **06** | **Shared Team Workspace** | `chmod`, `chown`, `chgrp`, user groups, special permissions (SGID, Sticky Bit) | ⏳ Upcoming |
+| **05** | **[Service Health Checker]** | `systemctl`, service management, process inspection, system logs | ✅ Completed |
+| **06** | **Shared Team Workspace** | `chmod`, `chown`, `chgrp`, user groups, special permissions (SGID, Sticky Bit) | Upcoming |
 | **07** | **Network Diagnostics Toolkit** | `ip`, `ping`, `ss`, `getent`, DNS resolution, routing table inspection | ⏳ Upcoming |
 | **08** | **Simple Web Status Page** | Local web servers, port binding, HTTP status codes, service logging | ⏳ Upcoming |
 | **09** | **Secure SSH Setup** | Key-based authentication, file permissions (`.ssh/`), firewall rules, SSH hardening | ⏳ Upcoming |
@@ -47,5 +47,7 @@ Each project is designed to build practical shell scripting skills, master core 
 ├── backup-utility/
 │   ├── backup.sh
 │   └── restore.sh
-└── disk-monitor/
-    └── disk_monitor.sh
+├── disk-monitor/
+│   └── disk_monitor.sh
+└── service-checker/
+    └── service_check.sh
