@@ -25,7 +25,7 @@ Each project is designed to build practical shell scripting skills, master core 
 | **04** | **[Disk Space Monitor](./disk-monitor)** | `df`, `awk`, `tr`, numeric conditionals (`-gt`), threshold alerting | ✅ Completed |
 | **05** | **[Service Health Checker]** | `systemctl`, service management, process inspection, system logs | ✅ Completed |
 | **06** | **[Shared Team Workspace]** | `chmod`, `chown`, `chgrp`, user groups, special permissions (SGID, Sticky Bit) | ✅ Completed |
-| **07** | **Network Diagnostics Toolkit** | `ip`, `ping`, `ss`, `getent`, DNS resolution, routing table inspection | ⏳ Upcoming |
+| **07** | **[Network Diagnostics Toolkit]** | `ip`, `ping`, `ss`, `getent`, DNS resolution, routing table inspection | ✅ Completed |
 | **08** | **Simple Web Status Page** | Local web servers, port binding, HTTP status codes, service logging | ⏳ Upcoming |
 | **09** | **Secure SSH Setup** | Key-based authentication, file permissions (`.ssh/`), firewall rules, SSH hardening | ⏳ Upcoming |
 | **10** | **Scheduled Maintenance** | `cron`, `systemd` timers, automated tasks, environment variables in non-interactive shells | ⏳ Upcoming |
@@ -40,7 +40,7 @@ Each project is designed to build practical shell scripting skills, master core 
 ├── README.md
 ├── sysreport/
 │   ├── sysreport.sh
-│   └── report.txt
+│   
 ├── file-organizer/
 │   └── organise.sh
 ├── backup-utility/
@@ -50,6 +50,8 @@ Each project is designed to build practical shell scripting skills, master core 
 │   └── disk_monitor.sh
 ├── service-checker/
 │   └── service_check.sh
-└── shared-workspace/
-    └── workspace_setup.sh
+├── shared-workspace/
+│   └── workspace_setup.sh
+└── user-audit/
+    └── user_audit.sh
 ```
