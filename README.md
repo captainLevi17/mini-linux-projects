@@ -27,7 +27,7 @@ Each project is designed to build practical shell scripting skills, master core 
 | **06** | **[Shared Team Workspace](./shared-workspace)** | `chmod`, `chown`, `chgrp`, user groups, special permissions (SGID, Sticky Bit) | ✅ Completed |
 | **07** | **[User & Access Auditing](./user-audit)** | `/etc/passwd`, `/etc/group`, `awk`, `getent`, `passwd -S`, `chage`, `sudo` vs. `wheel` | ✅ Completed |
 | **08** | **[Log Analyzer & Alerting](./log-analyzer)** | `journalctl` (`-p`, `--since`), `/var/log/auth.log`, `grep`, `awk`, threshold alerting | ✅ Completed |
-| **09** | **Network Diagnostics Toolkit** | `ip`, `ping`, `ss`, `getent`, DNS resolution, routing table inspection | ⏳ Planned |
+| **09** | **[Network Diagnostics Toolkit](./network-diagnostics)** | `ip`, `ping`, `ss`, `getent`, DNS resolution, routing table inspection | ✅ Completed |
 | **10** | **Scheduled Maintenance** | `cron`, `systemd` timers, automated tasks, environment variables in non-interactive shells | ⏳ Planned |
 | **11** | **Linux Admin Toolkit & Git** | Modular scripting, reusable functions, version control best practices | ⏳ Planned |
 | **12** | **Server Recovery Assistant** | Diagnostic checklists, log analysis (`journalctl`), system recovery workflows | ⏳ Planned |
@@ -55,5 +55,7 @@ Each project is designed to build practical shell scripting skills, master core 
 │   └── workspace_setup.sh
 ├── user-audit/
 │   └── user_audit.sh
-└── log-analyzer/
-    └── log_analyzer.sh
+├── log-analyzer/
+│   └── log_analyzer.sh
+└── network-diagnostics/
+    └── net_diag.sh
