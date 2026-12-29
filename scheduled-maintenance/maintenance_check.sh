@@ -1,8 +1,8 @@
 #!/bin/bash
 
-#LOG_FILE="${LOG_FILE:-$HOME/Projects/mini-linux-projects/scheduled-maintenance/maintenance.log}"
-SCRIPT_PATH="$(readlink -f "$0")"
-LOG_FILE="$(readlink -f "$0" | sed 's/maintenance_check.sh/maintenance.log/')"
+DEFAULT_LOG_FILE="$(readlink -f "$0" | sed 's/maintenance_check\.sh$/maintenance.log/')"
+LOG_FILE="${LOG_FILE:-$DEFAULT_LOG_FILE}"
+
 CYAN='\033[1;36m'
 GREEN='\033[1;32m'
 YELLOW='\033[1;33m'
